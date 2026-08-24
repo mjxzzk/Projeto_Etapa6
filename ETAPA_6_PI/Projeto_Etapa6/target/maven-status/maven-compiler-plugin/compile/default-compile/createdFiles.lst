@@ -1,0 +1,12 @@
+br\com\pi\repository\ProdutoRepository.class
+br\com\pi\model\Produto.class
+br\com\pi\model\Usuario.class
+br\com\pi\service\ProdutoService.class
+br\com\pi\validation\ProdutoValidator.class
+br\com\pi\service\LoginService.class
+br\com\pi\app\Main.class
+br\com\pi\repository\ProdutoRepositoryMemoria.class
+br\com\pi\repository\UsuarioRepositoryMemoria.class
+br\com\pi\service\UsuarioService.class
+br\com\pi\repository\UsuarioRepository.class
+br\com\pi\validation\UsuarioValidator.class
